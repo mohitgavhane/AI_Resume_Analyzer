@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+*.pyc
+Resume_Analysis_Report.pdf
